@@ -1,0 +1,42 @@
+{
+  "name": "chatgpt-docx-completeness-checker",
+  "version": "1.0.1",
+  "description": "Compare a complete ChatGPT or AI draft with readable body text in a DOCX and identify missing passages locally.",
+  "type": "module",
+  "license": "MIT",
+  "author": "BrandQuill",
+  "homepage": "https://brandquill.app/docx-completeness-checker",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brandquill/chatgpt-docx-completeness-checker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/brandquill/chatgpt-docx-completeness-checker/issues"
+  },
+  "keywords": [
+    "chatgpt",
+    "docx",
+    "word",
+    "completeness",
+    "document-review"
+  ],
+  "files": [
+    "bin",
+    "src",
+    "LICENSE",
+    "README.md"
+  ],
+  "bin": {
+    "check-docx": "./bin/check-docx.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@xmldom/xmldom": "^0.9.8",
+    "jszip": "^3.10.1"
+  }
+}
